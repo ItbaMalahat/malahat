@@ -1,128 +1,96 @@
-    "Mentorship sessions are free. I can't guarantee jobs, admissions, research positions, or publications. I can share what I've learned from my own experiences, help you think through a problem, and hopefully make your next step a little clearer.",
+import type {
+  ArticleEntry,
+  Certification,
+  CommunityService,
+  EducationEntry,
+  ExperienceEntry,
+  LeadershipRole,
+  MentorshipOption,
+  NavItem,
+  NewsItem,
+  ParagraphSegment,
+  PersonBlock,
+  Publication,
+  ProjectEntry,
+  ResearchProject,
+  SelectedWorkItem,
+  SocialLinks,
+  Bio,
+  Talk,
+} from "@/types/portfolio";
+
+export const siteConfig = {
+  name: "Itba Malahat",
+  roleSubtitle: "Machine Learning Engineer · Trustworthy AI Researcher",
+  title: "Itba Malahat | Trustworthy AI Researcher & Machine Learning Engineer",
+  description:
+    "Machine learning engineer and trustworthy AI researcher working on deepfake detection, multimodal learning, AI safety, and safer digital spaces in South Asia.",
+  url: "https://malahat.vercel.app",
+  primaryTagline: "Building AI systems—and digital spaces—worthy of trust.",
+  secondaryTagline: "I build for Pakistan and beyond.",
+  ogTitle: "Itba Malahat — Trustworthy AI Researcher & Machine Learning Engineer",
+  ogDescription:
+    "Researching deepfake detection, multimodal AI, and culturally grounded evaluation to build safer digital spaces in South Asia.",
+  profileImage: "/images/itba-malahat.jpg",
+  profileImageAlt:
+    "Portrait of Itba Malahat, a machine learning engineer and trustworthy AI researcher from Pakistan.",
 };
 
-export const mentorshipOptions: MentorshipOption[] = [
-  {
-    number: "01",
-    category: "Mentorship",
-    title: "Early-Career Industry Mentorship",
-    duration: "30 minutes",
-    intro: [
-      "For students, recent graduates, and early-stage professionals navigating careers in software, AI, data, automation, and technology.",
-    ],
-    topicsLabel: "We can talk about:",
-    topics: [
-      "Breaking into industry",
-      "Choosing a career direction",
-      "Moving from university to professional work",
-      "CVs, portfolios, and applications",
-      "Building technical experience",
-      "Navigating your first few roles",
-      "Research vs. industry",
-    ],
-    buttonLabel: "Book Mentorship",
-    calendlyUrl: "https://calendly.com/yourname/industry-mentorship",
-  },
-  {
-    number: "02",
-    category: "Mentorship",
-    title: "Getting Into Research",
-    duration: "30 minutes",
-    intro: [
-      "For students and early-career professionals who want to enter research but aren't sure where to begin.",
-    ],
-    topicsLabel: "We can talk about:",
-    topics: [
-      "Finding an area you're genuinely interested in",
-      "How to start reading research papers",
-      "Finding research gaps",
-      "Turning an interest into a research question",
-      "Approaching professors and researchers",
-      "Finding RA opportunities",
-      "Starting your first research project",
-      "Building toward publications or graduate research",
-    ],
-    buttonLabel: "Start Your Research Journey",
-    calendlyUrl: "https://calendly.com/yourname/research-mentorship",
-  },
-  {
-    number: "03",
-    category: "Mentorship",
-    title: "Research Problem Solving",
-    duration: "45 minutes",
-    intro: [
-      "Already have a problem or research idea?",
-      "Bring it to the session and we'll work through it together: understanding the problem, questioning assumptions, narrowing the scope, identifying relevant evidence, and figuring out what your next step should be.",
-    ],
-    note: "This isn't about giving you the answer. It's about helping you develop a better way to approach the problem.",
-    buttonLabel: "Work Through a Problem",
-    calendlyUrl: "https://calendly.com/yourname/research-problem-solving",
-  },
-  {
-    number: "04",
-    category: "Collaborate",
-    title: "Research Collaboration",
-    duration: "30 minutes",
-    intro: [
-      "For researchers, academics, labs, students, and practitioners interested in exploring potential research collaborations.",
-    ],
-    topicsLabel: "I'm particularly interested in conversations around:",
-    topics: [
-      "Trustworthy & Responsible AI",
-      "AI Safety",
-      "Deepfakes & Synthetic Media",
-      "Multimodal AI",
-      "Online Harms",
-      "AI and the Global South",
-      "Culturally grounded AI evaluation",
-      "Technology and society",
-    ],
-    note: "Have a research question, dataset, study, paper, project, or early-stage idea where our interests overlap? Tell me about it.",
-    buttonLabel: "Explore Research Collaboration",
-    calendlyUrl: "https://calendly.com/yourname/research-collaboration",
-  },
-  {
-    number: "05",
-    category: "Collaborate",
-    title: "Social Impact & Community Collaboration",
-    duration: "30 minutes",
-    intro: [
-      "For NGOs, social workers, activists, educators, student organizations, digital-rights groups, and community initiatives.",
-      "If you're working on a problem where technology or research could help, I'd love to hear about it.",
-    ],
-    topicsLabel: "I may be able to contribute through:",
-    topics: [
-      "Workshops and educational sessions",
-      "AI and digital-safety awareness",
-      "Technical guidance",
-      "Research",
-      "Resource development",
-      "Community initiatives",
-      "Awareness campaigns",
-      "Responsible technology projects",
-    ],
-    note: "Tell me about the people you are trying to help, the problem you're addressing, and where you think I could contribute.",
-    buttonLabel: "Let's Collaborate",
-    calendlyUrl: "https://calendly.com/yourname/social-impact",
-  },
+export const socialLinks: SocialLinks = {
+  email: "itbamalahat24@gmail.com",
+  emailObfuscated: "itbamalahat [AT] g**** [DOT] com",
+  linkedinLabel: "linkedin.com/in/itba-malahat",
+  linkedin: "https://linkedin.com/in/itba-malahat",
+  githubLabel: "github.com/ItbaMalahat",
+  github: "https://github.com/ItbaMalahat",
+  mediumLabel: "medium.com/@itbamalahat",
+  medium: "https://medium.com/@itbamalahat",
+  cv: "https://drive.google.com/file/d/1Lnq_wMIHqUaSA8u5iACIIkXJSXYzYu3N/view?usp=sharing",
+  location: "Pakistan",
+};
+
+export const navigation: NavItem[] = [
+  { label: "Home", href: "/" },
+  { label: "Research", href: "/research" },
+  { label: "Publications", href: "/publications" },
+  { label: "Experience", href: "/experience" },
+  { label: "Education", href: "/education" },
+  { label: "Projects", href: "/projects" },
+  { label: "Certifications", href: "/certifications" },
+  { label: "Leadership", href: "/leadership" },
+  { label: "Outreach", href: "/outreach" },
+  { label: "People", href: "/people" },
+  { label: "News", href: "/news" },
+  { label: "Articles", href: "/articles" },
+  { label: "About", href: "/about" },
+  { label: "Mentorship", href: "/mentorship" },
 ];
 
-export const contactPage = {
-  heading: "Let\u2019s work on something meaningful",
-  paragraphs: [
-    "I'm always up for research collaborations, responsible-AI work, speaking opportunities, and engineering projects that sit at the intersection of AI, data, and social impact.",
-    "If you're working on trustworthy AI, deepfake detection, multimodal systems, digital rights, or making online spaces safer for women, I'd love to hear from you.",
-  ],
-  collaborationCta: "For collaborations: itbamalahat [AT] g**** [DOT] com",
-  actions: [
-    { label: "Email me", href: `mailto:${socialLinks.email}` },
-    { label: "Connect on LinkedIn", href: socialLinks.linkedin },
-    { label: "Read my writing on Medium", href: socialLinks.medium },
-  ],
-};
+export function getNavigationItems() {
+  const items = [...navigation];
+  if (socialLinks.cv) {
+    items.push({ label: "CV", href: socialLinks.cv });
+  }
+  return items;
+}
 
-export const footer = {
-  copyright: siteConfig.name,
-  line: "Built with curiosity, care, and a commitment to technology for good.",
-  year: "2026",
-};
+export const homeIntro = {
+  greeting: "Hi, I'm Itba Malahat.",
+  paragraphs: [
+    [
+      "I'm a machine learning engineer and Research Assistant at the Software for Good Lab, LUMS, working with Dr. Abdul Ali Bangash on human–AI collaboration and empirical software engineering. I previously worked with Dr. Dilrukshi Gamage at the Colombo HCI Lab on deepfake detection, trustworthy AI, and media literacy for the Global South. I'm also part of the core team on the ",
+      {
+        text: "HCI Deepfake Detection for South Asia",
+        href: "https://sites.google.com/view/south-asia-deepfake-detection/team",
+      },
+      " initiative.",
+    ],
+    [
+      "I did my bachelor's in Computer Science at GIKI (Ghulam Ishaq Khan Institute of Engineering Sciences and Technology).",
+    ],
+    [
+      "I like to learn and solve problems.",
+    ],
+  ] as ParagraphSegment[][],
+  buttons: [
+    { label: "View Research", href: "/research" },
