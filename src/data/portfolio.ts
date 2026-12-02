@@ -245,7 +245,7 @@ export const publications: Publication[] = [
       "A structured review of more than 70 studies examining preprocessing strategies and their implications for robust medical-image analysis.",
   },
   {
-    section: "Submitted Manuscript",
+    section: "In Preparation",
     kind: "Survey",
     title: "Deepfake Detection in South Asia",
     authors: "Itba Malahat, Dr. Dilrukshi Gamage, Dr. Savindhu Herath, and Prof. Yash Raj Shrestha",
