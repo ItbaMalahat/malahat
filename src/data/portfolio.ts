@@ -381,7 +381,7 @@ export const education: EducationEntry[] = [
     institution:
       "Queen Mary University of London — QMUL",
     degree: "PhD in Computer Science - Human Robotic Teaming",
-   expected: "January 2027",
+    period: "January 2027 (expected)",
     location: "London, United Kingdom",
   },
   {
